@@ -1,0 +1,35 @@
+# Build outputs
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.exe
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+tests/standalone/*.exe
+*.log
+
+# Compiled eBPF
+ebpf/*.o
+ebpf/*.skel.h
+
+# Generated files
+compile_commands.json
+.cache/
+
+# Temporary
+*.tmp
+*.bak

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(dir:*)",
+      "Bash(where gcc:*)",
+      "Bash(gcc:*)",
+      "Bash(./test_standalone.exe:*)"
+    ]
+  }
+}
